@@ -1,0 +1,14 @@
+[package]
+name = "rustpulse-ai-bench"
+description = "Scaffolding for benchmarking how well AI models write Rust (placeholder)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+rustpulse-core.workspace = true
+sqlx.workspace = true
+serde.workspace = true
+chrono.workspace = true
+async-trait.workspace = true
+tracing.workspace = true

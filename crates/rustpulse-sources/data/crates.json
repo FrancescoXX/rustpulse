@@ -1,0 +1,229 @@
+[
+  {
+    "name": "serde",
+    "description": "A generic serialization/deserialization framework.",
+    "repository": "https://github.com/serde-rs/serde",
+    "homepage": "https://serde.rs",
+    "documentation": "https://docs.rs/serde",
+    "downloads_total": 384000000,
+    "downloads_7d": 4200000,
+    "previous_downloads_7d": 4100000,
+    "downloads_30d": 18200000,
+    "versions": [
+      { "version": "1.0.219", "published_at": "2026-05-28T10:00:00Z", "edition": "2018", "rust_version": "1.61" },
+      { "version": "1.0.218", "published_at": "2026-03-10T10:00:00Z", "edition": "2018", "rust_version": "1.61" }
+    ]
+  },
+  {
+    "name": "syn",
+    "description": "Parser for Rust source code.",
+    "repository": "https://github.com/dtolnay/syn",
+    "homepage": null,
+    "documentation": "https://docs.rs/syn",
+    "downloads_total": 352000000,
+    "downloads_7d": 3900000,
+    "previous_downloads_7d": 3850000,
+    "downloads_30d": 16500000,
+    "versions": [
+      { "version": "2.0.96", "published_at": "2026-05-20T10:00:00Z", "edition": "2021", "rust_version": "1.61" }
+    ]
+  },
+  {
+    "name": "quote",
+    "description": "Quasi-quoting macro quote!(...) for procedural macros.",
+    "repository": "https://github.com/dtolnay/quote",
+    "homepage": null,
+    "documentation": "https://docs.rs/quote",
+    "downloads_total": 341000000,
+    "downloads_7d": 3700000,
+    "previous_downloads_7d": 3650000,
+    "downloads_30d": 16000000,
+    "versions": [
+      { "version": "1.0.38", "published_at": "2026-04-15T10:00:00Z", "edition": "2018", "rust_version": "1.56" }
+    ]
+  },
+  {
+    "name": "libc",
+    "description": "Raw FFI bindings to platform libraries like libc.",
+    "repository": "https://github.com/rust-lang/libc",
+    "homepage": null,
+    "documentation": "https://docs.rs/libc",
+    "downloads_total": 333000000,
+    "downloads_7d": 3500000,
+    "previous_downloads_7d": 3480000,
+    "downloads_30d": 15000000,
+    "versions": [
+      { "version": "0.2.169", "published_at": "2026-05-02T10:00:00Z", "edition": "2021", "rust_version": "1.63" }
+    ]
+  },
+  {
+    "name": "tokio",
+    "description": "An event-driven, non-blocking I/O platform for async Rust.",
+    "repository": "https://github.com/tokio-rs/tokio",
+    "homepage": "https://tokio.rs",
+    "documentation": "https://docs.rs/tokio",
+    "downloads_total": 214000000,
+    "downloads_7d": 2800000,
+    "previous_downloads_7d": 2650000,
+    "downloads_30d": 11500000,
+    "versions": [
+      { "version": "1.45.0", "published_at": "2026-06-10T10:00:00Z", "edition": "2021", "rust_version": "1.70" },
+      { "version": "1.44.2", "published_at": "2026-04-08T10:00:00Z", "edition": "2021", "rust_version": "1.70" }
+    ]
+  },
+  {
+    "name": "rand",
+    "description": "Random number generators and other randomness functionality.",
+    "repository": "https://github.com/rust-random/rand",
+    "homepage": null,
+    "documentation": "https://docs.rs/rand",
+    "downloads_total": 201000000,
+    "downloads_7d": 2300000,
+    "previous_downloads_7d": 2250000,
+    "downloads_30d": 9800000,
+    "versions": [
+      { "version": "0.9.0", "published_at": "2026-02-18T10:00:00Z", "edition": "2021", "rust_version": "1.63" }
+    ]
+  },
+  {
+    "name": "regex",
+    "description": "An implementation of regular expressions for Rust.",
+    "repository": "https://github.com/rust-lang/regex",
+    "homepage": null,
+    "documentation": "https://docs.rs/regex",
+    "downloads_total": 192000000,
+    "downloads_7d": 2200000,
+    "previous_downloads_7d": 2180000,
+    "downloads_30d": 9400000,
+    "versions": [
+      { "version": "1.11.1", "published_at": "2026-01-22T10:00:00Z", "edition": "2021", "rust_version": "1.65" }
+    ]
+  },
+  {
+    "name": "clap",
+    "description": "A simple to use, efficient, and full-featured command line argument parser.",
+    "repository": "https://github.com/clap-rs/clap",
+    "homepage": null,
+    "documentation": "https://docs.rs/clap",
+    "downloads_total": 181000000,
+    "downloads_7d": 2100000,
+    "previous_downloads_7d": 2000000,
+    "downloads_30d": 9000000,
+    "versions": [
+      { "version": "4.5.40", "published_at": "2026-06-11T10:00:00Z", "edition": "2021", "rust_version": "1.74" }
+    ]
+  },
+  {
+    "name": "anyhow",
+    "description": "Flexible concrete error type built on std::error::Error.",
+    "repository": "https://github.com/dtolnay/anyhow",
+    "homepage": null,
+    "documentation": "https://docs.rs/anyhow",
+    "downloads_total": 172000000,
+    "downloads_7d": 1950000,
+    "previous_downloads_7d": 1900000,
+    "downloads_30d": 8400000,
+    "versions": [
+      { "version": "1.0.95", "published_at": "2026-04-29T10:00:00Z", "edition": "2018", "rust_version": "1.39" }
+    ]
+  },
+  {
+    "name": "tracing",
+    "description": "Application-level tracing for async-aware diagnostics.",
+    "repository": "https://github.com/tokio-rs/tracing",
+    "homepage": "https://tokio.rs",
+    "documentation": "https://docs.rs/tracing",
+    "downloads_total": 131000000,
+    "downloads_7d": 1700000,
+    "previous_downloads_7d": 1620000,
+    "downloads_30d": 7100000,
+    "versions": [
+      { "version": "0.1.41", "published_at": "2026-03-19T10:00:00Z", "edition": "2018", "rust_version": "1.65" }
+    ]
+  },
+  {
+    "name": "reqwest",
+    "description": "An ergonomic, batteries-included HTTP client.",
+    "repository": "https://github.com/seanmonstar/reqwest",
+    "homepage": null,
+    "documentation": "https://docs.rs/reqwest",
+    "downloads_total": 96000000,
+    "downloads_7d": 1250000,
+    "previous_downloads_7d": 1200000,
+    "downloads_30d": 5200000,
+    "versions": [
+      { "version": "0.12.15", "published_at": "2026-05-12T10:00:00Z", "edition": "2021", "rust_version": "1.71" }
+    ]
+  },
+  {
+    "name": "axum",
+    "description": "A web application framework that focuses on ergonomics and modularity.",
+    "repository": "https://github.com/tokio-rs/axum",
+    "homepage": "https://tokio.rs",
+    "documentation": "https://docs.rs/axum",
+    "downloads_total": 39000000,
+    "downloads_7d": 620000,
+    "previous_downloads_7d": 500000,
+    "downloads_30d": 2500000,
+    "versions": [
+      { "version": "0.8.4", "published_at": "2026-06-08T10:00:00Z", "edition": "2021", "rust_version": "1.75" },
+      { "version": "0.8.3", "published_at": "2026-03-27T10:00:00Z", "edition": "2021", "rust_version": "1.75" }
+    ]
+  },
+  {
+    "name": "sqlx",
+    "description": "An async, pure-Rust SQL toolkit with compile-time checked queries.",
+    "repository": "https://github.com/launchbadge/sqlx",
+    "homepage": null,
+    "documentation": "https://docs.rs/sqlx",
+    "downloads_total": 26500000,
+    "downloads_7d": 410000,
+    "previous_downloads_7d": 360000,
+    "downloads_30d": 1650000,
+    "versions": [
+      { "version": "0.8.3", "published_at": "2026-04-02T10:00:00Z", "edition": "2021", "rust_version": "1.78" }
+    ]
+  },
+  {
+    "name": "ratatui",
+    "description": "A library to build rich terminal user interfaces and dashboards.",
+    "repository": "https://github.com/ratatui/ratatui",
+    "homepage": "https://ratatui.rs",
+    "documentation": "https://docs.rs/ratatui",
+    "downloads_total": 9200000,
+    "downloads_7d": 180000,
+    "previous_downloads_7d": 120000,
+    "downloads_30d": 700000,
+    "versions": [
+      { "version": "0.29.0", "published_at": "2026-05-09T10:00:00Z", "edition": "2021", "rust_version": "1.74" }
+    ]
+  },
+  {
+    "name": "leptos",
+    "description": "A full-stack, isomorphic web framework leveraging fine-grained reactivity.",
+    "repository": "https://github.com/leptos-rs/leptos",
+    "homepage": "https://leptos.dev",
+    "documentation": "https://docs.rs/leptos",
+    "downloads_total": 3600000,
+    "downloads_7d": 95000,
+    "previous_downloads_7d": 62000,
+    "downloads_30d": 360000,
+    "versions": [
+      { "version": "0.7.5", "published_at": "2026-05-21T10:00:00Z", "edition": "2021", "rust_version": "1.76" }
+    ]
+  },
+  {
+    "name": "candle-core",
+    "description": "Minimalist ML framework for Rust with a focus on performance.",
+    "repository": "https://github.com/huggingface/candle",
+    "homepage": null,
+    "documentation": "https://docs.rs/candle-core",
+    "downloads_total": 2300000,
+    "downloads_7d": 70000,
+    "previous_downloads_7d": 41000,
+    "downloads_30d": 250000,
+    "versions": [
+      { "version": "0.8.2", "published_at": "2026-06-09T10:00:00Z", "edition": "2021", "rust_version": "1.75" }
+    ]
+  }
+]

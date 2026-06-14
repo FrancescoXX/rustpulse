@@ -1,0 +1,58 @@
+[workspace]
+resolver = "2"
+members = [
+    "apps/api",
+    "apps/worker",
+    "crates/rustpulse-core",
+    "crates/rustpulse-sources",
+    "crates/rustpulse-ai-bench",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+repository = "https://github.com/rustpulse/rustpulse"
+
+[workspace.dependencies]
+# Async runtime + web
+tokio = { version = "1", features = ["full"] }
+axum = "0.7"
+tower = { version = "0.5", features = ["util"] }
+tower-http = { version = "0.6", features = ["cors", "trace"] }
+
+# Serialization
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+chrono = { version = "0.4", features = ["serde"] }
+
+# Database. No TLS feature: RustPulse talks to Postgres over the project's
+# private network (plaintext), which keeps the build clean on musl/alpine.
+sqlx = { version = "0.8", default-features = false, features = [
+    "runtime-tokio",
+    "postgres",
+    "chrono",
+    "macros",
+    "migrate",
+] }
+
+# HTTP client for live data providers. rustls (no OpenSSL) so it builds on
+# the alpine/musl stage container as cleanly as on ubuntu dev.
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+
+# Tracing / logging
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+# Errors + misc
+anyhow = "1"
+thiserror = "1"
+async-trait = "0.1"
+
+# Internal crates
+rustpulse-core = { path = "crates/rustpulse-core" }
+rustpulse-sources = { path = "crates/rustpulse-sources" }
+rustpulse-ai-bench = { path = "crates/rustpulse-ai-bench" }
+
+[profile.release]
+opt-level = 2

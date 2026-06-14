@@ -1,0 +1,52 @@
+[
+  {
+    "advisory_id": "RUSTSEC-2021-0124",
+    "crate_name": "tokio",
+    "title": "Data race when sending and receiving after closing a oneshot channel",
+    "description": "Across a closed oneshot channel a data race could occur. Fixed by the linked patch release. Shown here as a historical, now-patched example.",
+    "date": "2021-11-16",
+    "patched": ">=1.8.4, <1.9.0 OR >=1.13.1",
+    "severity": "medium",
+    "url": "https://rustsec.org/advisories/RUSTSEC-2021-0124.html"
+  },
+  {
+    "advisory_id": "RUSTSEC-2023-0034",
+    "crate_name": "h2",
+    "title": "Resource exhaustion vulnerability may lead to denial of service",
+    "description": "An attacker could cause excessive memory usage by manipulating HTTP/2 streams. Patched in the listed versions.",
+    "date": "2023-04-14",
+    "patched": ">=0.3.17",
+    "severity": "high",
+    "url": "https://rustsec.org/advisories/RUSTSEC-2023-0034.html"
+  },
+  {
+    "advisory_id": "RUSTSEC-2020-0071",
+    "crate_name": "time",
+    "title": "Potential segfault in the time crate",
+    "description": "Unsound use of localtime_r could lead to a segfault. Patched in the listed versions.",
+    "date": "2020-11-18",
+    "patched": ">=0.2.23",
+    "severity": "high",
+    "url": "https://rustsec.org/advisories/RUSTSEC-2020-0071.html"
+  },
+  {
+    "advisory_id": "RUSTSEC-2022-0040",
+    "crate_name": "owning_ref",
+    "title": "Multiple soundness issues in owning_ref",
+    "description": "The crate has several known soundness issues and is effectively unmaintained. No fixed release is available.",
+    "date": "2022-01-26",
+    "patched": null,
+    "severity": "critical",
+    "url": "https://rustsec.org/advisories/RUSTSEC-2022-0040.html"
+  },
+  {
+    "advisory_id": "RUSTSEC-2021-0139",
+    "crate_name": "ansi_term",
+    "title": "ansi_term is unmaintained",
+    "description": "The maintainer has indicated the crate is no longer maintained. Consider alternatives. No fixed release is available.",
+    "date": "2021-08-25",
+    "patched": null,
+    "severity": "unmaintained",
+    "url": "https://rustsec.org/advisories/RUSTSEC-2021-0139.html"
+  }
+]

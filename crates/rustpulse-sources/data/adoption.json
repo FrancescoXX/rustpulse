@@ -1,0 +1,47 @@
+[
+  {
+    "source": "Stack Overflow Developer Survey",
+    "metric_name": "Most admired language",
+    "metric_value": 82.0,
+    "metric_label": "% of developers who want to keep using Rust",
+    "date": "2025-07-01",
+    "url": "https://survey.stackoverflow.co/2025",
+    "notes": "Rust has topped the 'most admired' list for multiple years. A sentiment signal, not a usage count."
+  },
+  {
+    "source": "TIOBE Index",
+    "metric_name": "Language ranking",
+    "metric_value": 13.0,
+    "metric_label": "Approximate position in the TIOBE index",
+    "date": "2026-06-01",
+    "url": "https://www.tiobe.com/tiobe-index/",
+    "notes": "TIOBE estimates popularity from search-engine results. Directional only."
+  },
+  {
+    "source": "RedMonk Language Rankings",
+    "metric_name": "Language ranking",
+    "metric_value": 19.0,
+    "metric_label": "Approximate RedMonk rank (GitHub + Stack Overflow)",
+    "date": "2026-01-01",
+    "url": "https://redmonk.com/sogrady/category/programming-languages/",
+    "notes": "RedMonk combines GitHub pull activity with Stack Overflow discussion."
+  },
+  {
+    "source": "State of Rust Survey",
+    "metric_name": "Use Rust at work",
+    "metric_value": 38.0,
+    "metric_label": "% of respondents using Rust in their day job",
+    "date": "2025-02-01",
+    "url": "https://blog.rust-lang.org/",
+    "notes": "Self-selected respondents from the Rust community. A community signal."
+  },
+  {
+    "source": "State of Rust Survey",
+    "metric_name": "Primary language at work",
+    "metric_value": 31.0,
+    "metric_label": "% for whom Rust is their main language at work",
+    "date": "2025-02-01",
+    "url": "https://blog.rust-lang.org/",
+    "notes": "Up year over year in recent surveys."
+  }
+]

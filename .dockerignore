@@ -1,0 +1,7 @@
+target/
+.cargo/
+apps/web/
+**/node_modules/
+**/.next/
+.git/
+.env

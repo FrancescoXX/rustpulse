@@ -1,0 +1,67 @@
+# RustPulse — local development stack.
+#
+#   cp .env.example .env
+#   docker compose up --build
+#
+# Brings up Postgres, runs migrations + seeds sample data (worker), then starts
+# the API and the web dashboard.
+
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: rustpulse
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d rustpulse"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+
+  # Applies migrations and loads sample data, then exits.
+  worker:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    command: ["rustpulse-worker", "seed"]
+    environment:
+      DATABASE_URL: postgres://postgres:postgres@db:5432/rustpulse
+      RUST_LOG: info
+    depends_on:
+      db:
+        condition: service_healthy
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    environment:
+      DATABASE_URL: postgres://postgres:postgres@db:5432/rustpulse
+      GITHUB_TOKEN: ${GITHUB_TOKEN:-}
+      RUST_LOG: info
+    ports:
+      - "8080:8080"
+    depends_on:
+      worker:
+        condition: service_completed_successfully
+
+  web:
+    build:
+      context: ./apps/web
+      dockerfile: Dockerfile
+    environment:
+      API_BASE_URL: http://api:8080
+      PORT: "3000"
+      NODE_ENV: production
+    ports:
+      - "3000:3000"
+    depends_on:
+      - api
+
+volumes:
+  pgdata:

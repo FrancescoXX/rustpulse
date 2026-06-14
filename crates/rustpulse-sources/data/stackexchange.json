@@ -1,0 +1,29 @@
+[
+  {
+    "source": "Stack Overflow Developer Survey",
+    "metric_name": "Used in the past year",
+    "metric_value": 13.5,
+    "metric_label": "% of all respondents who used Rust",
+    "date": "2025-07-01",
+    "url": "https://survey.stackoverflow.co/2025",
+    "notes": "Share of surveyed developers reporting Rust use. A sample, not the whole population."
+  },
+  {
+    "source": "Stack Overflow Developer Survey",
+    "metric_name": "Want to use next year",
+    "metric_value": 28.0,
+    "metric_label": "% who want to work with Rust",
+    "date": "2025-07-01",
+    "url": "https://survey.stackoverflow.co/2025",
+    "notes": "Interest/intent signal among surveyed developers."
+  },
+  {
+    "source": "Stack Overflow",
+    "metric_name": "Questions tagged [rust]",
+    "metric_value": 47000.0,
+    "metric_label": "Approximate cumulative questions tagged rust",
+    "date": "2026-06-01",
+    "url": "https://stackoverflow.com/questions/tagged/rust",
+    "notes": "Cumulative tag volume; grows over time as the community asks more questions."
+  }
+]

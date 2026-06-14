@@ -1,0 +1,68 @@
+zerops:
+  # Development setup — appdev (Ubuntu). The build only fetches dependencies;
+  # the agent compiles and runs the API via `cargo` through the dev server,
+  # and applies migrations + seed by hand. The container idles on a no-op.
+  - setup: dev
+    build:
+      base: rust@stable
+      os: ubuntu
+      envVariables:
+        # Redirect the cargo registry into the project tree so Zerops caches
+        # it between builds.
+        CARGO_HOME: ./.cargo
+      buildCommands:
+        - cargo fetch
+      deployFiles:
+        - ./
+      cache:
+        - .cargo/registry
+    run:
+      base: rust@stable
+      os: ubuntu
+      envVariables:
+        CARGO_HOME: /var/www/.cargo
+        # sqlx connects over the private network; connectionString omits the
+        # db name, so build the URL from the discrete db_* keys.
+        DATABASE_URL: postgresql://${db_user}:${db_password}@${db_hostname}:${db_port}/${db_dbName}
+        RUST_LOG: info
+      ports:
+        - port: 8080
+          httpSupport: true
+      # No supervised app in dev — the agent runs `cargo run -p rustpulse-api`
+      # (or the built binary) via the dev server.
+      start: zsc noop --silent
+
+  # Production setup — appstage (Alpine/musl). Compiles optimized binaries and
+  # runs the supervised API. Migrations + seed run once per deploy version.
+  - setup: prod
+    build:
+      base: rust@stable
+      envVariables:
+        CARGO_HOME: ./.cargo
+      buildCommands:
+        - cargo build --release
+      deployFiles:
+        - ./target/release/rustpulse-api
+        - ./target/release/rustpulse-worker
+      cache:
+        - .cargo/registry
+        - target
+    deploy:
+      readinessCheck:
+        httpGet:
+          port: 8080
+          path: /api/health
+    run:
+      base: rust@stable
+      envVariables:
+        DATABASE_URL: postgresql://${db_user}:${db_password}@${db_hostname}:${db_port}/${db_dbName}
+        RUST_LOG: info
+      initCommands:
+        # execOnce keys are per deploy version so migrate/seed run once across
+        # containers, atomically with the code they ship with.
+        - zsc execOnce ${appVersionId}-migrate -- ./target/release/rustpulse-worker migrate
+        - zsc execOnce ${appVersionId}-seed -- ./target/release/rustpulse-worker seed
+      ports:
+        - port: 8080
+          httpSupport: true
+      start: ./target/release/rustpulse-api

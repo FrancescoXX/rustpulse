@@ -1,0 +1,16 @@
+[package]
+name = "rustpulse-sources"
+description = "Data source providers for RustPulse (crates.io, GitHub, RustSec, surveys)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+rustpulse-core.workspace = true
+sqlx.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+chrono.workspace = true
+async-trait.workspace = true
+reqwest.workspace = true
+tracing.workspace = true

@@ -1,0 +1,21 @@
+# Rust
+/target
+/.cargo
+**/*.rs.bk
+
+# Node / Next.js (apps/web)
+node_modules/
+.next/
+out/
+.turbo/
+npm-debug.log*
+yarn-error.log*
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Editor / OS
+.DS_Store
+*.swp

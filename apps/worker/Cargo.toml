@@ -1,0 +1,20 @@
+[package]
+name = "rustpulse-worker"
+description = "RustPulse ingestion worker: migrate, seed, and (future) live ingest"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "rustpulse-worker"
+path = "src/main.rs"
+
+[dependencies]
+rustpulse-core.workspace = true
+rustpulse-sources.workspace = true
+rustpulse-ai-bench.workspace = true
+tokio.workspace = true
+sqlx.workspace = true
+anyhow.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
