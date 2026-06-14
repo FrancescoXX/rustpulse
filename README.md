@@ -10,7 +10,9 @@ benchmarks — and presents them in a single, calm, credible dashboard.
 > worldwide Rust usage. RustPulse is honest about what the data can and cannot
 > tell you.
 
-<img width="1003" height="872" alt="image" src="https://github.com/user-attachments/assets/bcdb266d-eea4-400a-91d3-d611431a7a41" />
+<img width="1428" height="1190" alt="image" src="https://github.com/user-attachments/assets/090206ea-f972-43eb-ac6d-74f304faaa78" />
+
+
 
 
 ---
